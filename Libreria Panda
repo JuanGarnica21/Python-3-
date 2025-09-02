@@ -1,0 +1,10 @@
+import pandas as pd  # Se importa la librería pandas con el alias pd xd
+
+# Crear una lista simple
+nombres = ['Juan', 'Cesar', 'Andres']
+
+# Crear una Serie de Pandas a partir de la lista
+serie_nombres = pd.Series(nombres)
+
+# Mostrar la Serie en pantalla
+print(serie_nombres)
